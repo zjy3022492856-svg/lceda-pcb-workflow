@@ -1,0 +1,21 @@
+---
+name: lceda-pcb-workflow
+description: Organize and review LCEDA Pro schematic and PCB deliverables for standalone civilian low-voltage educational electronics. Use when a user asks for schematic review, library and footprint verification, evidence-based acceptance, or stage-gated PCB review in LCEDA Pro. Requires explicit approval before PCB edits or production submission.
+---
+
+# LCEDA Pro workflow with review gates
+
+## Scope and prerequisites
+
+Use for independent civilian educational electronics, such as a low-voltage environmental sensor board. Do not use for weapon-specific systems, hazardous assemblies, or safety-critical designs. Do not assume LCEDA Pro is installed, connected, or controllable from this agent. If the configured local tool is absent, provide a manual review checklist and mark native checks **NOT RUN**. Never bypass a permission boundary.
+
+## Workflow
+
+1. Confirm the intended project and authorized phase. Record goals, constraints, deliverables and source of each requirement. Distinguish confirmed requirements from assumptions. The original is not modified during a read-only review; use a user-approved copy if changes become necessary.
+2. Verify tool availability, target document and version read-only. See [tooling](references/tooling.md). A successful tool call is not proof of an engineering outcome. Record evidence from the target document and do not invent a result.
+3. For the schematic, review actual artifact readability, correspondence of identifiers and component/footprint records, netlist evidence, and check output, using the [schematic review](references/schematic-review.md). Hand incomplete evidence and unresolved warnings back to the user.
+4. Stop after schematic review in a formal project. Require explicit user approval for the specific next PCB phase. Vague instructions to continue or a later review do not grant approval. Only a separate, explicitly approved teaching exercise may proceed through more than one phase without a new stop. Approval to review never grants approval to modify.
+5. For the approved PCB phase, review against the user-provided mechanical and manufacturing requirements, with the [PCB review](references/pcb-review.md). Save only approved evidence. Where a second phase requires approval, stop. Production submission is always a separate decision.
+6. Return an evidence-based acceptance table. Use [acceptance](references/acceptance.md) and [examples](references/examples.md). Classify each requirement separately: PASS, FAIL, UNVERIFIED, NOT RUN, or NOT APPLICABLE. A passing configured DRC is not a manufacturing or functional sign-off. Never represent an unverified item as a pass.
+
+Write human-facing reports in the user's language. Keep exact LCEDA UI labels, file names, identifiers, and raw evidence when helpful.
