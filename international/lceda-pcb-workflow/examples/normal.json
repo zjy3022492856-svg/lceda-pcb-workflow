@@ -1,0 +1,37 @@
+{
+  "fixture": "synthetic-led-v1",
+  "revision": "mock-A",
+  "gate": "HOLD",
+  "checks": {
+    "readability": {
+      "status": "PASS",
+      "basis": "Lesson A \u00a71 local trace visible",
+      "observation": "Both nearby endpoints traceable at print size",
+      "evidence": {
+        "revision": "mock-A",
+        "kind": "sheet-view",
+        "locator": "mock sheet 1 B2"
+      }
+    },
+    "outline": {
+      "status": "PASS",
+      "basis": "Lesson A \u00a72 closed boundary",
+      "observation": "One closed outline object",
+      "evidence": {
+        "revision": "mock-A",
+        "kind": "boundary-inventory",
+        "locator": "mock inventory row 1"
+      }
+    },
+    "drc": {
+      "status": "PASS",
+      "basis": "Lesson A \u00a73 mock profile P1 zero findings",
+      "observation": "P1 reports zero findings",
+      "evidence": {
+        "revision": "mock-A",
+        "kind": "rule-log",
+        "locator": "mock log line 2"
+      }
+    }
+  }
+}

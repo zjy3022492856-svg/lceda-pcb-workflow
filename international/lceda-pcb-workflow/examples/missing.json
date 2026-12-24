@@ -1,0 +1,25 @@
+{
+  "fixture": "synthetic-led-v1",
+  "revision": "mock-A",
+  "gate": "HOLD",
+  "checks": {
+    "readability": {
+      "status": "UNVERIFIED",
+      "basis": "Lesson A \u00a71 local trace visible",
+      "observation": "Only a cropped view supplied",
+      "evidence": null
+    },
+    "outline": {
+      "status": "UNVERIFIED",
+      "basis": null,
+      "observation": "No inventory or mechanical source supplied",
+      "evidence": null
+    },
+    "drc": {
+      "status": "NOT RUN",
+      "basis": "Lesson A \u00a73 mock profile P1 zero findings",
+      "observation": "No editor connected",
+      "evidence": null
+    }
+  }
+}
